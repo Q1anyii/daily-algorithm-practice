@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -22,6 +22,8 @@
     "daily_count": 3,
     "p1_max_per_day": 1,
     "random_pool_swap_probability": 0.25,
+    "fluent_min_interval_days": 3,
+    "no_repeat_consecutive_days": true,
     "interval_by_streak": {
       "1": 7,
       "2": 14,
@@ -98,20 +100,30 @@
       "slug": "levelOrder",
       "source": "P0",
       "status": "forgot",
-      "last_date": "2026-11-28",
-      "due_date": "2026-11-29",
-      "streak": 0,
-      "note": "自述没想出思路，看讲解后写出 BFS + 逐层 size 快照，代码正确但非独立完成；次日优先重抽"
+      "last_date": "2026-11-29",
+      "due_date": "2026-12-06",
+      "streak": 1,
+      "note": "第 2 次做：BFS + 逐层 size 快照一次写出，空树/斜树/层间空缺用例全过，昨日卡点未复现；再顺畅一次转 fluent"
     },
     {
       "id": 79,
       "slug": "exist",
       "source": "P1",
       "status": "forgot",
-      "last_date": "2026-11-28",
-      "due_date": "2026-11-29",
-      "streak": 0,
-      "note": "2026-11-02 曾提交过（07950a2）；只独立想出 DFS 框架，used 访问标记与 Counter 计数剪枝靠看思路补；次日优先重抽"
+      "last_date": "2026-11-29",
+      "due_date": "2026-12-06",
+      "streak": 1,
+      "note": "第 2 次做：补齐了昨天靠看思路的两处——used 二维访问标记 + Counter 字符数剪枝，回溯还原正确，用例全过；再顺畅一次转 fluent"
+    },
+    {
+      "id": 300,
+      "slug": "lengthOfLIS",
+      "source": "P0",
+      "status": "forgot",
+      "last_date": "2026-11-29",
+      "due_date": "2026-12-06",
+      "streak": 1,
+      "note": "自述做过但忘了（旧解 O(n²) DP）；本次写出 tails 二分 O(n log n) 版，用例全过；第 7 行残留 IDE 自动导入 debugpy 已删。再顺畅一次转 fluent"
     }
   ]
 }
