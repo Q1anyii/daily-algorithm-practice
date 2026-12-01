@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -124,6 +124,36 @@
       "due_date": "2026-12-06",
       "streak": 1,
       "note": "自述做过但忘了（旧解 O(n²) DP）；本次写出 tails 二分 O(n log n) 版，用例全过；第 7 行残留 IDE 自动导入 debugpy 已删。再顺畅一次转 fluent"
+    },
+    {
+      "id": 215,
+      "slug": "findKthLargest",
+      "source": "P0",
+      "status": "forgot",
+      "last_date": "2026-12-01",
+      "due_date": "2026-12-02",
+      "streak": 0,
+      "note": "自述能想出框架和解法、卡在代码落地上；先按堆写了一版（代码里已注释），改用随机 pivot 三分快选，target 在 large/equal/small 三段间的换算写对，用例全过。次日重做看代码熟练度"
+    },
+    {
+      "id": 206,
+      "slug": "reverseList",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-01",
+      "due_date": "2026-12-08",
+      "streak": 1,
+      "note": "标准迭代反转，cur/prev/temp 三指针顺序一次写对，空链表、单节点、负数重复用例全过"
+    },
+    {
+      "id": 199,
+      "slug": "rightSideView",
+      "source": "P1",
+      "status": "fluent",
+      "last_date": "2026-12-01",
+      "due_date": "2026-12-08",
+      "streak": 1,
+      "note": "首次见；开头看到二叉树想跳过，放到最后做时认出是层序遍历变体，BFS 逐层 len(queue) 快照取每层末尾，左子树更深的边界也过"
     }
   ]
 }
