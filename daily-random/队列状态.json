@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -40,20 +40,20 @@
       "slug": "inorderTraversal",
       "source": "P0",
       "status": "fluent",
-      "last_date": "2026-11-25",
-      "due_date": "2026-12-02",
-      "streak": 1,
-      "note": "顺畅；递归与迭代两版都写了，提交迭代版。2026-11-28 口径修正：streak=1 按阶梯应为 fluent，原记 first_attempt 会导致到期漏抽"
+      "last_date": "2026-12-02",
+      "due_date": "2026-12-16",
+      "streak": 2,
+      "note": "顺畅；递归与迭代两版都写了，提交迭代版。2026-11-28 口径修正：streak=1 按阶梯应为 fluent，原记 first_attempt 会导致到期漏抽。2026-12-02 重做：一行递归中序直接写出，无试错痕迹；streak → 2"
     },
     {
       "id": 141,
       "slug": "hasCycle",
       "source": "P0",
       "status": "fluent",
-      "last_date": "2026-11-25",
-      "due_date": "2026-12-02",
-      "streak": 1,
-      "note": "顺畅；快慢指针，无额外空间。2026-11-28 口径修正：同 94，streak=1 应为 fluent"
+      "last_date": "2026-12-02",
+      "due_date": "2026-12-16",
+      "streak": 2,
+      "note": "顺畅；快慢指针，无额外空间。2026-11-28 口径修正：同 94，streak=1 应为 fluent。2026-12-02 重做：快慢指针一次写出，环检测放在移动之后，未在起点误判；streak → 2"
     },
     {
       "id": 62,
@@ -130,10 +130,10 @@
       "slug": "findKthLargest",
       "source": "P0",
       "status": "forgot",
-      "last_date": "2026-12-01",
-      "due_date": "2026-12-02",
-      "streak": 0,
-      "note": "自述能想出框架和解法、卡在代码落地上；先按堆写了一版（代码里已注释），改用随机 pivot 三分快选，target 在 large/equal/small 三段间的换算写对，用例全过。次日重做看代码熟练度"
+      "last_date": "2026-12-02",
+      "due_date": "2026-12-09",
+      "streak": 1,
+      "note": "自述能想出框架和解法、卡在代码落地上；先按堆写了一版（代码里已注释），改用随机 pivot 三分快选，target 在 large/equal/small 三段间的换算写对，用例全过。次日重做看代码熟练度。2026-12-02 重做：自述 pass，顺序为「先三分快选、后补小顶堆」——随机 pivot 三分快选一次落对，target 换算与边界判断写对、用例全过；之后才补的小顶堆版本以注释保留、未启用（不是先堆再换做法）；streak → 1，仍留卡题队列，再顺畅一次转 fluent"
     },
     {
       "id": 206,
