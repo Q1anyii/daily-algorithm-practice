@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -154,6 +154,36 @@
       "due_date": "2026-12-08",
       "streak": 1,
       "note": "首次见；开头看到二叉树想跳过，放到最后做时认出是层序遍历变体，BFS 逐层 len(queue) 快照取每层末尾，左子树更深的边界也过"
+    },
+    {
+      "id": 3,
+      "slug": "lengthOfLongestSubstring",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-03",
+      "due_date": "2026-12-10",
+      "streak": 1,
+      "note": "自述完成，未提卡点；dict 存字符最后位置 + left 指针滑动，重复字符出现时写 max(left, pos[ch] + 1) 防 left 回退，abba / dvdf 两个收缩陷阱用例全过。P0 默认做过，记顺畅"
+    },
+    {
+      "id": 146,
+      "slug": "LRUCache",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-03",
+      "due_date": "2026-12-10",
+      "streak": 1,
+      "note": "自述完成，未提卡点；OrderedDict 实现，get 命中用 move_to_end 刷新，put 满容量用 popitem(last=False) 逐出最旧，容量 1、get 返回 0、连续写同 key 用例全过。可优化点：put 命中已有 key 时用 pop + 重新插入，而不是 move_to_end + 覆盖，功能正确但多一次哈希操作"
+    },
+    {
+      "id": 226,
+      "slug": "invertTree",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-03",
+      "due_date": "2026-12-10",
+      "streak": 1,
+      "note": "自述完成，未提卡点；先交换左右子树再分别递归，递归返回值未接回 root.left / root.right、靠副作用完成；空树、左右斜树、重复值、翻转两次还原用例全过"
     }
   ]
 }
