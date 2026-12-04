@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -69,31 +69,31 @@
       "id": 64,
       "slug": "minPathSum",
       "source": "P0",
-      "status": "forgot",
-      "last_date": "2026-11-27",
-      "due_date": "2026-12-04",
-      "streak": 1,
-      "note": "重做顺畅，用例全过；但第 46 行条件写成 n == 0（应为 j == 0），靠 dp 初值为 0 才侥幸算对，下次重点看这个边界"
+      "status": "fluent",
+      "last_date": "2026-12-04",
+      "due_date": "2026-12-18",
+      "streak": 2,
+      "note": "重做顺畅，用例全过；但第 46 行条件写成 n == 0（应为 j == 0），靠 dp 初值为 0 才侥幸算对，下次重点看这个边界。2026-12-04 重做：一维滚动数组一次写出，三题里没提卡点，用例全过；streak 1→2 转 fluent。仍有两处隐患需保留警示：① `elif i == 0 and j == 0` 分支永远不会命中（`i == 0` 在前面已截走），(0,0) 是靠 dp 全 0 初始化、`dp[-1]` 恰好为 0 才对；② 该分支若被前置就会把单格网格算错，属于靠初值侥幸的同一类写法"
     },
     {
       "id": 1,
       "slug": "twoSum",
       "source": "P0",
-      "status": "forgot",
-      "last_date": "2026-11-27",
-      "due_date": "2026-12-04",
-      "streak": 1,
-      "note": "重做顺畅，先查再存的顺序写对，未再出现下标与值混淆"
+      "status": "fluent",
+      "last_date": "2026-12-04",
+      "due_date": "2026-12-18",
+      "streak": 2,
+      "note": "重做顺畅，先查再存的顺序写对，未再出现下标与值混淆。2026-12-04 重做：一次写出，先查 diff 再存 nums[i]，返回 [seen[diff], i] 顺序正确，同元素复用、重复值、负数、大值边界用例全过；streak 1→2 转 fluent"
     },
     {
       "id": 236,
       "slug": "lowestCommonAncestor",
       "source": "P0",
       "status": "forgot",
-      "last_date": "2026-11-27",
-      "due_date": "2026-12-04",
-      "streak": 1,
-      "note": "重做顺畅，递归框架与返回条件一次写全"
+      "last_date": "2026-12-04",
+      "due_date": "2026-12-05",
+      "streak": 0,
+      "note": "重做顺畅，递归框架与返回条件一次写全。2026-12-04 重做：⚠ 警示——自述只想到骨架（`if root is p or root is q: return root` + 两次递归调用），没有把 left/right 的返回值合并回父节点、也没补 `if not root`，属于只搭框架未落到结果；streak 记 1 的部分作废归零，转回卡题队首，次日重做。核心要背的三步：递归拿 left/right → 两边都非空则当前节点即答案 → 否则返回非空的那一边"
     },
     {
       "id": 102,
