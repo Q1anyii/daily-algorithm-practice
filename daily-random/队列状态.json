@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -60,10 +60,10 @@
       "slug": "uniquePaths",
       "source": "P0",
       "status": "fluent",
-      "last_date": "2026-11-28",
-      "due_date": "2026-12-05",
-      "streak": 1,
-      "note": "第 3 天定性重做：一维滚动数组一次写出，码面无冗余；首次做的表格构造卡点未复现"
+      "last_date": "2026-12-05",
+      "due_date": "2026-12-19",
+      "streak": 2,
+      "note": "第 3 天定性重做：一维滚动数组一次写出，码面无冗余；首次做的表格构造卡点未复现。2026-12-05 第三次：`dp = [1] * n` 一维滚动，内层 `dp[j] += dp[j - 1]` 一次写出，单行/单列/对称/100×100 大数用例全过；streak 1→2 转 fluent，间隔 14 天"
     },
     {
       "id": 64,
@@ -90,10 +90,10 @@
       "slug": "lowestCommonAncestor",
       "source": "P0",
       "status": "forgot",
-      "last_date": "2026-12-04",
-      "due_date": "2026-12-05",
-      "streak": 0,
-      "note": "重做顺畅，递归框架与返回条件一次写全。2026-12-04 重做：⚠ 警示——自述只想到骨架（`if root is p or root is q: return root` + 两次递归调用），没有把 left/right 的返回值合并回父节点、也没补 `if not root`，属于只搭框架未落到结果；streak 记 1 的部分作废归零，转回卡题队首，次日重做。核心要背的三步：递归拿 left/right → 两边都非空则当前节点即答案 → 否则返回非空的那一边"
+      "last_date": "2026-12-05",
+      "due_date": "2026-12-12",
+      "streak": 1,
+      "note": "重做顺畅，递归框架与返回条件一次写全。2026-12-04 重做：⚠ 警示——自述只想到骨架（`if root is p or root is q: return root` + 两次递归调用），没有把 left/right 的返回值合并回父节点、也没补 `if not root`，属于只搭框架未落到结果；streak 记 1 的部分作废归零，转回卡题队首，次日重做。核心要背的三步：递归拿 left/right → 两边都非空则当前节点即答案 → 否则返回非空的那一边。2026-12-05 重做：12-04 缺的两处都补上了——`if not root or root is p or root is q` 守卫齐全，left/right 各自接住返回值后 `if left and right: return root`，否则 `return left if left else right`；相邻/跨层/互为祖先/左右斜树/负数/根为 p 用例全过。streak 0→1，仍留卡题队列，再顺畅一次转 fluent"
     },
     {
       "id": 102,
@@ -184,6 +184,16 @@
       "due_date": "2026-12-10",
       "streak": 1,
       "note": "自述完成，未提卡点；先交换左右子树再分别递归，递归返回值未接回 root.left / root.right、靠副作用完成；空树、左右斜树、重复值、翻转两次还原用例全过"
+    },
+    {
+      "id": 74,
+      "slug": "searchMatrix",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-05",
+      "due_date": "2026-12-12",
+      "streak": 1,
+      "note": "P0 默认做过；自述完成未提卡点。把矩阵当一维数组二分：`left, right = 0, m * n` 半开区间，`while left < right`，`matrix[mid // n][mid % n]` 定位，`target > cur` 时 `left = mid + 1`、否则 `right = mid`，写法自洽。小瑕疵：`m, n = len(matrix), len(matrix[0])` 在空矩阵判断之前，真传 [] 会先抛 IndexError，那句 `if m == 0` 等于摆设；约束 m>=1 不影响通过"
     }
   ]
 }
