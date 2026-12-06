@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -99,31 +99,31 @@
       "id": 102,
       "slug": "levelOrder",
       "source": "P0",
-      "status": "forgot",
-      "last_date": "2026-11-29",
-      "due_date": "2026-12-06",
-      "streak": 1,
-      "note": "第 2 次做：BFS + 逐层 size 快照一次写出，空树/斜树/层间空缺用例全过，昨日卡点未复现；再顺畅一次转 fluent"
+      "status": "fluent",
+      "last_date": "2026-12-06",
+      "due_date": "2026-12-20",
+      "streak": 2,
+      "note": "第 2 次做：BFS + 逐层 size 快照一次写出，空树/斜树/层间空缺用例全过，昨日卡点未复现；再顺畅一次转 fluent。2026-12-06 第 3 次：`deque` + `cur_size = len(queue)` 快照，`if not root: return []` 前置，左右子判空入队，层间空位（[1,2,3,null,4,null,5]）不错位；streak 1→2 转 fluent，间隔 14 天"
     },
     {
       "id": 79,
       "slug": "exist",
       "source": "P1",
-      "status": "forgot",
-      "last_date": "2026-11-29",
-      "due_date": "2026-12-06",
-      "streak": 1,
-      "note": "第 2 次做：补齐了昨天靠看思路的两处——used 二维访问标记 + Counter 字符数剪枝，回溯还原正确，用例全过；再顺畅一次转 fluent"
+      "status": "fluent",
+      "last_date": "2026-12-06",
+      "due_date": "2026-12-20",
+      "streak": 2,
+      "note": "第 2 次做：补齐了昨天靠看思路的两处——used 二维访问标记 + Counter 字符数剪枝，回溯还原正确，用例全过；再顺畅一次转 fluent。2026-12-06 第 3 次：`used` 二维布尔矩阵 + 四方向偏移数组，`if idx == len(word): return True` 放最前，失败分支逐层还原 `used[i][j] = False`，成功分支直接向上返回（不还原也没问题，因为整棵树就此退出），起点先比 `board[i][j] == word[0]` 再进 dfs；9 格同字母走满、超格数、对角不算相邻、同格不可复用用例全过；streak 1→2 转 fluent。可读性小瑕疵：`dfs(i + x, y + j, ...)` 两组参数顺序反着写，加法可交换所以不影响结果，但看着别扭，统一成 `(i + x, j + y)` 更清楚"
     },
     {
       "id": 300,
       "slug": "lengthOfLIS",
       "source": "P0",
-      "status": "forgot",
-      "last_date": "2026-11-29",
-      "due_date": "2026-12-06",
-      "streak": 1,
-      "note": "自述做过但忘了（旧解 O(n²) DP）；本次写出 tails 二分 O(n log n) 版，用例全过；第 7 行残留 IDE 自动导入 debugpy 已删。再顺畅一次转 fluent"
+      "status": "fluent",
+      "last_date": "2026-12-06",
+      "due_date": "2026-12-20",
+      "streak": 2,
+      "note": "自述做过但忘了（旧解 O(n²) DP）；本次写出 tails 二分 O(n log n) 版，用例全过；第 7 行残留 IDE 自动导入 debugpy 已删。再顺畅一次转 fluent。2026-12-06 第 3 次：手写二分维护 tails（`while left < right` + `tails[mid] >= n` 取 lower_bound，`left == len(tails)` 则 append，否则原地替换），未依赖 bisect；空数组返回 0、全同元素、递减、负值、2500 规模用例全过。旧 O(n²) DP 版以注释保留在文件里；streak 1→2 转 fluent"
     },
     {
       "id": 215,
