@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "stage": "p0",
   "pools": {
     "p0": {
@@ -194,6 +194,36 @@
       "due_date": "2026-12-12",
       "streak": 1,
       "note": "P0 默认做过；自述完成未提卡点。把矩阵当一维数组二分：`left, right = 0, m * n` 半开区间，`while left < right`，`matrix[mid // n][mid % n]` 定位，`target > cur` 时 `left = mid + 1`、否则 `right = mid`，写法自洽。小瑕疵：`m, n = len(matrix), len(matrix[0])` 在空矩阵判断之前，真传 [] 会先抛 IndexError，那句 `if m == 0` 等于摆设；约束 m>=1 不影响通过"
+    },
+    {
+      "id": 48,
+      "slug": "rotate",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-07",
+      "due_date": "2026-12-14",
+      "streak": 1,
+      "note": "P0 默认做过；自述完成未提卡点。转置 + 逐行双指针反转，原地完成：外层 `for i in range(n)`、内层从 `i + 1` 起交换，避免重复换回；`left, right = 0, n - 1` 逐行收缩。1×1 / 2×2 / 3×3 / 4×4 / 5×5 下标换算、负值与 0、旋转四次还原用例全过。无试错痕迹"
+    },
+    {
+      "id": 121,
+      "slug": "maxProfit",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-07",
+      "due_date": "2026-12-14",
+      "streak": 1,
+      "note": "P0 默认做过；自述完成未提卡点。一次遍历：`cur` 维护历史最低价，先 `cur = min(cur, prices[i])` 再 `max_pro = max(max_pro, prices[i] - cur)`，回看式写法，未出现「先卖后买」。单日 / 两日 / 全等 / 单调递减 / 最低点在末尾 / 含 0 价格 / 10^5 单调上升用例全过。只记不改：`cur = prices[0]` 在循环前取值，真传 [] 会 IndexError，约束 length>=1 不影响；同日先更新最低价会让当天差值算成 0，无害"
+    },
+    {
+      "id": 20,
+      "slug": "isValid",
+      "source": "P0",
+      "status": "fluent",
+      "last_date": "2026-12-07",
+      "due_date": "2026-12-14",
+      "streak": 1,
+      "note": "P0 默认做过；自述完成未提卡点。`mapping` 只放右括号到左括号的映射，左括号一律入栈；右括号走 `if not stack or stack.pop() != mapping[ch]` 短路判断，栈空与类型不匹配一并拦下，末尾 `len(stack) == 0` 收口。空串 / 单个左右括号 / `([)]` 交错 / `){}}{` 顺序错 / 5000 层嵌套用例全过。`pop()` 写在条件里，短路保证栈空时不取值，写法紧但正确"
     }
   ]
 }
